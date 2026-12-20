@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/version-1.0.0-e04f26?style=flat-square" alt="Version 1.0.0" />
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D6?style=flat-square" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/built%20with-Rust%20%2B%20WebView2-DEA584?style=flat-square" alt="Built with Rust and WebView2" />
+  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License" />
 </p>
 
 ---
@@ -178,4 +179,5 @@ Hasil build otomatis tersimpan di folder `dist\`:
 - **Keterbatasan yang diketahui:**
   - DirectX/Vulkan in-game overlay bawaan Discord Electron tidak didukung.
   - Game Activity / Rich Presence RPC lokal belum disertakan di versi `1.0.0`.
+- **Lisensi:** Proyek ini dirilis di bawah [MIT License](LICENSE).
 - **Disclaimer:** Proyek ini adalah wrapper desktop independen dan tidak berafiliasi dengan Discord Inc. Semua merek dagang adalah milik masing-masing pemiliknya.
