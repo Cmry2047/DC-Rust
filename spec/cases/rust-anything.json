@@ -1,0 +1,6 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "dc-rust",
+  "run": [],
+  "timeout_secs": 30
+}

@@ -1,0 +1,4 @@
+bin.name = "dc-rust"
+args = ["--check-hotkey", "ctrl+shift+m"]
+status.code = 0
+fs.sandbox = true

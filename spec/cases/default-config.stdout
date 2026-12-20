@@ -1,0 +1,12 @@
+close_to_tray = true
+efficiency_mode = true
+block_telemetry = true
+start_minimized = false
+custom_css_enabled = true
+window_width = 1280
+window_height = 800
+window_maximized = false
+hotkey_toggle_window = "Ctrl+Shift+D"
+hotkey_toggle_mute = "Ctrl+Shift+M"
+hotkey_toggle_deafen = "Ctrl+Shift+U"
+custom_css_path = ""

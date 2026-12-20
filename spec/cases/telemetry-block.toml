@@ -1,0 +1,4 @@
+bin.name = "dc-rust"
+args = ["--check-url", "https://discord.com/api/v9/science"]
+status.code = 0
+fs.sandbox = true

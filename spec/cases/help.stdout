@@ -1,0 +1,13 @@
+DC Rust 1.0.0 - Ultra-lightweight native Rust Discord desktop client
+
+Usage: dc-rust [OPTIONS]
+
+Options:
+  --minimized                 Start minimized to the system tray
+  --autostart                 Start minimized on Windows login
+  --print-default-config      Print default config.toml to stdout
+  --validate-config <PATH>    Validate a config.toml file
+  --check-url <URL>           Classify URL as allow, block, or external
+  --check-hotkey <SPEC>       Validate and normalize a hotkey string
+  -h, --help                  Print this help message
+  -V, --version               Print version

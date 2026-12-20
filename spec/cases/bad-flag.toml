@@ -1,0 +1,4 @@
+bin.name = "dc-rust"
+args = ["--unknown-flag"]
+status.code = 2
+fs.sandbox = true

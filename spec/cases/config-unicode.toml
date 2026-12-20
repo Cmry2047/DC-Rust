@@ -1,0 +1,4 @@
+bin.name = "dc-rust"
+args = ["--validate-config", "config.toml"]
+status.code = 0
+fs.sandbox = true

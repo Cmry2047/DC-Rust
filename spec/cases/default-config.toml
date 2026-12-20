@@ -1,0 +1,4 @@
+bin.name = "dc-rust"
+args = ["--print-default-config"]
+status.code = 0
+fs.sandbox = true

@@ -1,0 +1,53 @@
+{
+  "schema": "rust-anything/spec-approved@1",
+  "cases": {
+    "bad-flag": {
+      "hash": "ac3124f848557d7589925cfa4f8f113d583b7dcea5b46aacc71028ac92077f0e",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "bad-url": {
+      "hash": "26cd358d3ad4054addf52073c09858050d3718aa1a6a7a01548ab6a79742ecdc",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "config-missing": {
+      "hash": "16d0bbc5a55c5dcebc7e1bdd5ce78a584eae0fa52f43469c5bbd90abf6f28d39",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "config-unicode": {
+      "hash": "4db16122b0a3a7e11b922ed5ea25e381443ccdd677dff91f5a9d18634fcd391b",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "default-config": {
+      "hash": "960b05dd440b009dac92283b7dfa99024af3590b182925ad7f184beed0bf3039",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "external-link": {
+      "hash": "b4f363d0cf4660fd05be80dcf94473f9c87f9a7be700fbcd84ce97592acbe5ec",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "help": {
+      "hash": "e629d051162babf17f5f94f0d2ba81221effee1a38626b0062e9d3ea5f7ebe7b",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "hotkey-invalid": {
+      "hash": "b61e9a9f77ff202d90c52422ae4d51d829b2300d507b0b69636b72173f23f998",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "hotkey-valid": {
+      "hash": "263a04e3d5c7aaa7835b2a67eafb4b5f411825e1bb4ca2bd0bccda90a0137741",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "telemetry-allow": {
+      "hash": "5ac29abcc49fe3571f16ad929b8175f122fa4c7e64cdafd9d8adae6166470af1",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "telemetry-block": {
+      "hash": "30a5e48e3e96e8dcda47fd52075bc8d56beb36fe382b628e8b0a37fa02c1225f",
+      "at": "2026-12-20T17:17:11Z"
+    },
+    "version": {
+      "hash": "3674d4aa73592259193c0a3d4a90843dde6817a8ae96ae0bb2c5427a3228e887",
+      "at": "2026-12-20T17:17:11Z"
+    }
+  }
+}

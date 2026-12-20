@@ -1,0 +1,4 @@
+bin.name = "dc-rust"
+args = ["--check-url", "https://github.com/rust-lang/rust"]
+status.code = 0
+fs.sandbox = true
